@@ -1,3 +1,7 @@
+## 👋 Hi, I'm Fathul Amin (Amin) 
+Informatics Engineering — Universitas Trunodjoyo Madura
+Welcome to my GitHub profile. A documentation space for coursework projects, code experiments, and explorations in technology and AI.
+
 ## 🌐 Socials:
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/fathul.amin_) [![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?logo=YouTube&logoColor=white)](https://www.youtube.com/@fathul_amin) [![Lynk.id](https://img.shields.io/badge/Lynk.id-%2300B14F.svg?logo=linktree&logoColor=white)](https://lynk.id/fathulamin_)
 
