@@ -1,5 +1,5 @@
 ## 👋 Hi, I'm Fathul Amin (AMIN) 
-I'm an **Informatics Engineering '24 student** at **Universitas TrunoDjoyo Madura**.
+I'm an **Informatics Engineering student** at **Universitas TrunoDjoyo Madura**.
 Welcome to my GitHub profile. A documentation space for coursework projects, code experiments, and explorations in technology and AI.
 
 ## 🌐 Socials:
