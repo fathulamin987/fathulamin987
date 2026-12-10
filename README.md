@@ -1,4 +1,4 @@
-## 👋 Hi, I'm Fathul Amin (Amin) 
+## 👋 Hi, I'm Fathul Amin (AMIN) 
 Informatics Engineering — Universitas Trunodjoyo Madura
 Welcome to my GitHub profile. A documentation space for coursework projects, code experiments, and explorations in technology and AI.
 
